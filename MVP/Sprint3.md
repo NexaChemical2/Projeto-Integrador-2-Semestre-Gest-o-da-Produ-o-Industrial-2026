@@ -44,7 +44,7 @@
 | Sprint | Entregas Principais                          | Status   |
 |--------|----------------------------------------------|----------|
 | 03     | Vizualiçao clara e intuitiuva do observatório  | Concluído |
-| 04     | Filtragem das organizações que compõe o ecossistema  | Concluído |
+| 03     | Filtragem das organizações que compõe o ecossistema  | Concluído |
 
 ---
 
@@ -72,6 +72,6 @@
 ---
 
 ## 📂 Anexos / Evidências
-<img width="1600" height="936" alt="WhatsApp Image 2026-10-26 at 19 48 49" src="https://github.com/user-attachments/assets/81b1c91d-908b-4ab5-baf1-4a08a36ac276" />
+
 
  **
