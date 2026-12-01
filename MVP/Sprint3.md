@@ -1,15 +1,15 @@
 # 📌 MVP - Nexa Chemical
 
 ## 🎯 Objetivo do MVP
-> Disponibilizar o Product Backlog e a Limpeza da Base de Dados.
-- **Problema solucionado:** Ausência de uma visualização clara das organizações que compõe o ecossistema do PIT ( Parque técnologico de São José dos Campos ).
-- **Hipótese:**  Uma tela inicial interativa, com visualizações gráficas e recursos de filtragem, facilitando a compreensão das informações.
+> Disponibilizar a versão final do Observatório.
+- **Problema solucionado:** Ausência de visualização e indicadores das organizações que compõem o ecossistema do PIT (Parque Tecnológico de São José dos Campos).
+- **Hipótese:**  Telas interativas com visualizações gráficas e recursos de filtragem, facilitando a compreensão das informações.
 - **Valor Entregue:** Disponibilização de dados limpos, tratados e organizados em um painel de Business Intelligence (BI).
 
 ---
 
 ## 📝 Descrição da Solução
-> Desenvolvimento do product backlog e limpeza inicial da base de dados.   
+> Desenvolvimento  
 - **Funcionalidades incluídas:**  
   - Desenvolvimento da estrutura inicial do Observatório em uma plataforma de BI.
   - Implementação da primeira visualização dos dados tratados.
