@@ -9,23 +9,23 @@
 ---
 
 ## 📝 Descrição da Solução
-> Desenvolvimento  
+> Finalização dos painéis do BI, com a implementação de duas novas interfaces voltadas à ampliação das análises e à exploração dos dados do ecossistema.
 - **Funcionalidades incluídas:**  
-  - Desenvolvimento da estrutura inicial do Observatório em uma plataforma de BI.
-  - Implementação da primeira visualização dos dados tratados.
-  - Apresentação gráfica das informações para facilitar sua interpretação.
-  - Disponibilização de filtros para exploração dos dados e análise das organizações que compõem o ecossistema.
-- **Limitações:** Ausência de bases de dados externas complementares para ampliar a contextualização e a interpretação das informações.
-- **Escopo reduzido:** Construção da tela principal do BI e à implementação das funcionalidades essenciais para a primeira versão do Observatório.
+  - Conclusão da estruturação dos painéis e implementação dos filtros interativos do Observatório em BI.
+  - Consolidação e a presentação dos dados previamente tratados.
+  - Desenvolvimento de representações gráficas para facilitar a compreensão das informações.
+  - Disponibilização de recursos de filtragem para a exploração dos dados e segmentação das organizações integrantes do ecossistema.
+- **Limitações:** Ausência de integração com bases de dados externas complementares, restringindo a ampliação do contexto e o aprofundamento das análises. 
+- **Escopo reduzido:** Desenvolvimento da interface principal do BI e implementação dos recursos fundamentais para disponibilizar a versão final e funcional do Observatório.
 
 ---
 
 ## 👥 Personas / Usuários-Alvo
 - **Persona 1: Gestor de Políticas Públicas**  
-  - Dores: Dificuldade de acessar e compreender informações estruturadas sobre o ecossistema devido à ausência de visualizações claras e intuitivas dos dados tratados.
+  - Dores: Acesso facilitado a informações organizadas e representações visuais intuitivas que possibilitem compreender o cenário e as características do ecossistema.
 
 - **Persona 2: Analista de Dados**  
-  - Dores:  Necessidade de compreender a estrutura, os indicadores e os recursos de filtragem do BI para explorar os dados, identificar padrões e realizar análises do ecossistema.
+  - Dores: Compreensão da estrutura, dos indicadores e dos mecanismos de filtragem do BI para explorar informações, identificar padrões e desenvolver análises sobre o ecossistema.
 
 ---
 
@@ -43,35 +43,37 @@
 ## 📅 Sprint(s) Relacionadas
 | Sprint | Entregas Principais                          | Status   |
 |--------|----------------------------------------------|----------|
-| 03     | Vizualiçao clara e intuitiuva do observatório  | Concluído |
-| 03     | Filtragem das organizações que compõe o ecossistema  | Concluído |
+| 05     | Disponibilização de perfis detalhados das organizações.  | Concluído |
+| 06     | Implementação de pesquisa por tecnologias, competências e áreas de atuação.  | Concluído |
+| 07     | Mapeamento das relações entre os atores do ecossistema.  | Concluído |
+| 08     | Identificação das conexões e oportunidades de parceria entre as organizações.  | Concluído |
 
 ---
 
 ## 📊 Critérios de Aceitação
 
-- O MVP deve permitir que o usuário acesse e explore a tela inicial do Observatório, avaliando se as funcionalidades implementadas atendem às necessidades identificadas.
-- Os dados apresentados devem estar organizados, tratados e disponíveis em visualizações que facilitem sua compreensão.
-- O sistema deve disponibilizar filtros funcionais para a exploração das informações e a seleção das organizações que compõem o ecossistema.
-- A aplicação dos filtros deve atualizar as visualizações correspondentes de maneira consistente com os critérios selecionados.
-- A interface deve apresentar as informações de forma clara e intuitiva, permitindo que o usuário compreenda os principais elementos do painel.
+- O MVP deve possibilitar o acesso e a exploração da versão final do Observatório, permitindo verificar se as funcionalidades desenvolvidas correspondem aos requisitos e às necessidades identificadas.
+- Os dados devem estar estruturados, tratados e apresentados por meio de recursos visuais que facilitem sua interpretação.
+- A plataforma deve oferecer filtros funcionais que permitam a exploração das informações e a identificação das organizações integrantes do ecossistema.
+- As seleções realizadas nos filtros devem atualizar corretamente os elementos visuais, mantendo a coerência dos resultados apresentados.
+- A interface deve proporcionar uma navegação intuitiva e organizada, facilitando o entendimento das informações, indicadores e funcionalidades disponíveis.
 
 ---
 
 ## 📈 Métricas de Validação
 
-* O MVP permite que o usuário analise o Product Backlog e explore os cenários propostos, possibilitando avaliar se as funcionalidades desenvolvidas atendem às necessidades e aos requisitos identificados. Além da disposição de uma base de dados limpa, centralizada e padronizada para melhores resultados. 
+O MVP deve possibilitar a exploração e a realização de análises a partir da versão final do Observatório, permitindo verificar se as funcionalidades implementadas atendem aos requisitos e às necessidades previamente identificadas. Adicionalmente, deve disponibilizar uma base de dados centralizada, organizada, tratada e padronizada, assegurando maior consistência e confiabilidade nas informações apresentadas.
 
 ---
 
 ## 🚀 Próximos Passos
-- Aprimoramentos previstos a partir do feedback
-- Refinamentos na usabilidade
-- Ampliação das funcionalidades para o próximo incremento
-  
+- Avaliação da solução entregue e coleta de feedback dos usuários.
+- Identificação de oportunidades de melhoria a partir da utilização do Observatório.
+- Análise da possibilidade de integração de novas bases de dados complementares.
+- Aprimoramento dos recursos de consulta, filtragem e visualização das informações.
+- Planejamento de futuras atualizações e expansão das funcionalidades do Observatório.
+
 ---
 
 ## 📂 Anexos / Evidências
 
-
- **
