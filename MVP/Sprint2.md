@@ -1,7 +1,7 @@
 # 📌 MVP - Nexa Chemical
 
 ## 🎯 Objetivo do MVP
-> Disponibilizar o Product Backlog e a Limpeza da Base de Dados.
+> Disponibilizar visualização inicial do Observatório. 
 - **Problema solucionado:** Ausência de uma visualização clara, intuitiva e estruturada dos dados do Observatório.
 - **Hipótese:**  Uma tela inicial interativa, com visualizações gráficas e recursos de filtragem, facilitando a compreensão das informações.
 - **Valor Entregue:** Disponibilização de dados limpos, tratados e organizados em um painel de Business Intelligence (BI).
@@ -9,7 +9,7 @@
 ---
 
 ## 📝 Descrição da Solução
-> Desenvolvimento do product backlog e limpeza inicial da base de dados.   
+> Desenvolvimento da tela inicial do Power BI, contemplando a estruturação inicial e a implementação das primeiras interfaces e funcionalidades de navegação e integração. 
 - **Funcionalidades incluídas:**  
   - Desenvolvimento da estrutura inicial do Observatório em uma plataforma de BI.
   - Implementação da primeira visualização dos dados tratados.
@@ -22,10 +22,10 @@
 
 ## 👥 Personas / Usuários-Alvo
 - **Persona 1: Gestor de Políticas Públicas**  
-  - Dores: Dificuldade de acessar e compreender informações estruturadas sobre o ecossistema devido à ausência de visualizações claras e intuitivas dos dados tratados.
+  - Dores: Limitação no acesso e na interpretação das informações do ecossistema, em decorrência da ausência de representações visuais organizadas, claras e intuitivas dos dados tratados.
 
 - **Persona 2: Analista de Dados**  
-  - Dores:  Necessidade de compreender a estrutura, os indicadores e os recursos de filtragem do BI para explorar os dados, identificar padrões e realizar análises do ecossistema.
+  - Dores:  Necessidade de compreender a estrutura e as funcionalidades do BI para explorar dados e identificar padrões do ecossistema.
 
 ---
 
@@ -33,32 +33,32 @@
 
 | Rank | Prioridade | User Storie | Sprint |
 | ------ | ----------- | ----------- | ------- |
-| 3 | Média | Como usuário do observatório, quero acessar uma página inicial clara, intuitiva e visualmente organizada, para compreender rapidamente a proposta da paltaforma e navegar facilmente pelas principais funcionalidades.  | 2 |
-| 4 | Média | Como usuário do observatório quero visualizar as organizações que compõe o ecossitema do PIT (Parque de Inovação Técnológica São José dos Campos) organizada por clusters, área de atuação e competência, para compreender como o ecossitema está estruturado. | 2 |
+| 3 | Média | Como usuário do Observatório, quero acessar uma página inicial clara, intuitiva e visualmente organizada, para compreender rapidamente a proposta da plataforma e navegar facilmente pelas principais funcionalidades. | 2 |
+| 4 | Média | Como usuário do Observatório, quero visualizar as organizações que compõem o ecossistema do PIT SJC (Parque de Inovação Tecnológica de São José dos Campos), organizada por clusters, áreas de atuação, competências, para compreender como o ecossistema está estruturado. | 2 |
 
 ---
 
 ## 📅 Sprint(s) Relacionadas
 | Sprint | Entregas Principais                          | Status   |
 |--------|----------------------------------------------|----------|
-| 03     | Vizualiçao clara e intuitiuva do observatório  | Concluído |
-| 04     | Filtragem das organizações que compõe o ecossistema  | Concluído |
+| 03     | Apresentação visual acessível, objetiva e intuitiva dos dados do Observatório.  | Concluído |
+| 04     | Identificação e segmentação das organizações integrantes do ecossistema.  | Concluído |
 
 ---
 
 ## 📊 Critérios de Aceitação
 
-- O MVP deve permitir que o usuário acesse e explore a tela inicial do Observatório, avaliando se as funcionalidades implementadas atendem às necessidades identificadas.
-- Os dados apresentados devem estar organizados, tratados e disponíveis em visualizações que facilitem sua compreensão.
-- O sistema deve disponibilizar filtros funcionais para a exploração das informações e a seleção das organizações que compõem o ecossistema.
-- A aplicação dos filtros deve atualizar as visualizações correspondentes de maneira consistente com os critérios selecionados.
-- A interface deve apresentar as informações de forma clara e intuitiva, permitindo que o usuário compreenda os principais elementos do painel.
+- O MVP deve possibilitar o acesso e a navegação pela tela inicial do Observatório, permitindo avaliar a adequação das funcionalidades implementadas às necessidades levantadas;
+- As informações devem estar devidamente organizadas e tratadas, sendo apresentadas em recursos visuais que favoreçam sua interpretação;
+- O painel deve disponibilizar filtros proporcionais que permitam explorar os dados e segmentar as organizações integrantes do ecossistema;
+- Os filtros aplicados devem refletir corretamente nas visualizações, garantindo a consistência das informações apresentadas;
+- A interface deve proporcionar uma experiência de navegação clara e intuitiva, facilitando a compreensão dos indicadores e elementos apresentados. 
 
 ---
 
 ## 📈 Métricas de Validação
 
-* O MVP permite que o usuário analise o Product Backlog e explore os cenários propostos, possibilitando avaliar se as funcionalidades desenvolvidas atendem às necessidades e aos requisitos identificados. Além da disposição de uma base de dados limpa, centralizada e padronizada para melhores resultados. 
+* O MVP possibilita a exploração da tela inicial do BI, permitindo avaliar as funcionalidades implementadas e verificar sua aderência às necessidades e aos requisitos previamente identificados. 
 
 ---
 
