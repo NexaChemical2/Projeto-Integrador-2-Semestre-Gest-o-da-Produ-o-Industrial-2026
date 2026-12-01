@@ -70,6 +70,5 @@
 ---
 
 ## 📂 Anexos / Evidências
-<img width="1600" height="936" alt="WhatsApp Image 2026-10-26 at 19 48 49" src="https://github.com/user-attachments/assets/81b1c91d-908b-4ab5-baf1-4a08a36ac276" />
-
- **
+<img width="1153" height="656" alt="image" src="https://github.com/user-attachments/assets/61aecdda-a743-4f07-9457-a778c8c5668a" />
+<img width="1152" height="652" alt="Captura de tela de 2026-12-01 19-02-53" src="https://github.com/user-attachments/assets/267cabdb-9160-4f0e-8d59-662f3bc36cbc" />
