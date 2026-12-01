@@ -78,14 +78,17 @@ O MVP deve possibilitar a exploração e a realização de análises a partir da
 ## 📂 Anexos / Evidências
 <img width="1155" height="656" alt="TELA - VISÃO GERAL" src="https://github.com/user-attachments/assets/6bfd1a14-5f0d-472d-9017-944101079b74" />
 
+---
 
+<img width="1154" height="656" alt="TELA - SEGMENTOS" src="https://github.com/user-attachments/assets/a1f59e0f-c1ec-465f-aa5e-e20a80491af1" />
+
+---
 
 <img width="1153" height="654" alt="TELA - EMPRESAS" src="https://github.com/user-attachments/assets/1f271aec-f556-4d99-aa60-1a9dcfda2813" />
+
+---
 
 
 <img width="1152" height="656" alt="TELA - PERFIL DAS EMPRESAS" src="https://github.com/user-attachments/assets/2fa7483c-59fb-4453-9bf4-f7d4fe725baf" />
 
-
-<img width="1154" height="656" alt="TELA - SEGMENTOS" src="https://github.com/user-attachments/assets/a1f59e0f-c1ec-465f-aa5e-e20a80491af1" />
-
-
+---
